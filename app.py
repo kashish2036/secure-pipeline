@@ -3,8 +3,8 @@ import sqlite3
 
 app = Flask(__name__)
 
-# HARDCODED SECRET (Gitleaks will detect this pattern)
-AWS_SECRET_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY" 
+# HARDCODED SECRET (Gitleaks will detect this GitHub token format)
+GITHUB_TOKEN = "ghp_123456789012345678901234567890123456"
 
 @app.route('/')
 def index():
