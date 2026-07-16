@@ -3,8 +3,8 @@ import sqlite3
 
 app = Flask(__name__)
 
-# HARDCODED SECRET (Gitleaks will detect this)
-AWS_SECRET_KEY = "AKIAIOSFODNN7EXAMPLE_SECRET_KEY_DONT_DO_THIS" 
+# HARDCODED SECRET (Gitleaks will detect this pattern)
+AWS_SECRET_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY" 
 
 @app.route('/')
 def index():
